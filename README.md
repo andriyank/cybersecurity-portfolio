@@ -84,6 +84,17 @@ Home security lab built with Kali Linux (WSL2), Docker, and SafeLine WAF on a Wi
 Hands-on testing of Broken Access Control and IDOR (Insecure Direct Object Reference) against DVWA, deployed behind SafeLine WAF. Demonstrates how signature-based WAFs fail to detect logic-layer vulnerabilities — includes Forced Browsing and IDOR test scenarios, WAF log verification, and root-cause analysis mapped to OWASP Top 10 (A01:2021) and CWE-639/CWE-862.
 📂 [View Repository](https://github.com/andriyank/Penetration-Testing-Broken-Access-Control-IDOR)
 
+### 🔹 Malware Analysis Writeups
+
+Static and dynamic malware analysis writeups performed in preparation for SOC Operator / XDR roles. Each report cross-references VirusTotal, ANY.RUN, and Hybrid Analysis, includes MITRE ATT&CK technique mapping (with Navigator visualization), IOC extraction, and containment recommendations — documenting discrepancies between sources rather than glossing over them.
+📂 [View Repository](https://github.com/andriyank/Malware-Analysis-Writeups)
+
+### 🔹 Automation
+
+Scripts and tools for automating recurring security operations tasks — built to reduce manual effort in triage, data collection, and reporting workflows.
+📂 [View Repository](https://github.com/andriyank/Automation)
+
+
 ## 🎯 Currently Learning
 
 - Burp Suite Web Testing *(in progress)*
