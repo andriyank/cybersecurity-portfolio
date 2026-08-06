@@ -94,6 +94,11 @@ Static and dynamic malware analysis writeups performed in preparation for SOC Op
 Scripts and tools for automating recurring security operations tasks — built to reduce manual effort in triage, data collection, and reporting workflows.
 📂 [View Repository](https://github.com/andriyank/Automation)
 
+### QA Automation Engineering with Cypress + TypeScript
+[github.com/andriyank/QA-Automation-Engineering-with-Cypress-TypeScript](https://github.com/andriyank/QA-Automation-Engineering-with-Cypress-TypeScript)
+
+End-to-end web automation testing project built with Cypress and TypeScript — covers environment setup, writing test specs, CLI test execution, and interpreting results using a live e-commerce demo target.
+
 
 ## 🎯 Currently Learning
 
