@@ -95,10 +95,9 @@ Scripts and tools for automating recurring security operations tasks — built t
 📂 [View Repository](https://github.com/andriyank/Automation)
 
 ### QA Automation Engineering with Cypress + TypeScript
-[github.com/andriyank/QA-Automation-Engineering-with-Cypress-TypeScript](https://github.com/andriyank/QA-Automation-Engineering-with-Cypress-TypeScript)
 
 End-to-end web automation testing project built with Cypress and TypeScript — covers environment setup, writing test specs, CLI test execution, and interpreting results using a live e-commerce demo target.
-
+📂 [View Repository](https://github.com/andriyank/QA-Automation-Engineering-with-Cypress-TypeScript)
 
 ## 🎯 Currently Learning
 
