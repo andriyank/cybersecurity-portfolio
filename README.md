@@ -1,5 +1,5 @@
 ![Banner](./images/banner.svg)
-# 🔐 Andryan Kurniawan — Cybersecurity Portfolio
+# 🔐 Andriyan Kurniawan — Cybersecurity Portfolio
 
 **Blue Team → Red Team | Pentesting | Security Research**
 
